@@ -1,0 +1,6 @@
+name: leancursor
+version: "0.1.0"
+description: "LeanCursor read-only Windows taskbar probe. No capture or input."
+provides_tools:
+  - leancursor_taskbar_status
+

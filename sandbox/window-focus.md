@@ -1,0 +1,3 @@
+# Window focus test
+
+Resolve the requested app and window first. If the user asks LeanCursor to inspect an app, restore and foreground only that matched window if needed, then verify the active app and any requested channel before reading or taking an image. If the app or channel is ambiguous, or the window cannot be restored, stop. Named controls first; if unavailable, use one screenshot of just the verified target window. Apply normal approval controls and stop if a required approval is unavailable. Permission to open or inspect is not permission to submit or change anything. Do not attempt repeated focus or coordinate input with stale observations.
