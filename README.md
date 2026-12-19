@@ -6,6 +6,9 @@ LeanCursor is an early project for Hermes Agent. The goal is to use push-to-talk
 
 - [Project site](https://thediamondsaint.github.io/leancursor/)
 - [Development roadmap](ROADMAP.md)
+- [Open-source research and reuse plan](UPSTREAM.md)
+- [Offline pilot and test plan](sandbox/offline-pilot.md)
+- [Taskbar capture prototype](tools/taskbar-capture.md)
 
 ## Status
 
