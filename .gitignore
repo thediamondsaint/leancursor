@@ -1,0 +1,27 @@
+# Secrets and machine-local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+config.local.*
+secrets/
+
+# Local test artifacts
+artifacts/
+captures/
+screenshots/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+
+# Editor and build output
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
